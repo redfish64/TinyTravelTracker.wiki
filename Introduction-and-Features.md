@@ -9,7 +9,7 @@ You can use this app to record your daily activities and give you interesting in
 and more!
 
 Following are the features of Tiny Travel Tracker:
-
+* It uses [Mapzen](https://mapzen.com/) for the maps. All previously used map tiles are cached, so you can track your activities without an Internet connection. 
 * It is a light weight application that can be safely left on all the time. It keeps track of its own battery usage to prevent excessive battery drain.
 * It can handle hundreds of thousands of points-- years worth of data, all at once. No need to worry about trying to categorize and save it yourself. It's all there and always available.
 * The data is encrypted using 256-bit AES (meaning it is as secure as, say, using your bank website) and can be password protected. No other malicious apps can make use of the GPS data, and it is completely private. Your data is not uploaded to any website but remains on your phone at all times, and is easily wiped away by uninstalling the app.
