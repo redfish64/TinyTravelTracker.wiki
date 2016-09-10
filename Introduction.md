@@ -1,0 +1,1 @@
+Tiny Travel Tracker is an [Open Source](https://en.wikipedia.org/wiki/Open-source_software) [GPS](https://en.wikipedia.org/wiki/Global_Positioning_System) tracking software created by [redfish64](https://github.com/redfish64).
