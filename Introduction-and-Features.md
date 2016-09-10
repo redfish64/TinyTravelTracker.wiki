@@ -10,7 +10,7 @@ and more!
 
 Following are the features of Tiny Travel Tracker:
 
-* It can be safely left on all the time. It keeps track of its own battery usage to prevent excessive battery drain.
+* It is a light weight application that can be safely left on all the time. It keeps track of its own battery usage to prevent excessive battery drain.
 * It can handle hundreds of thousands of points-- years worth of data, all at once. No need to worry about trying to categorize and save it yourself. It's all there and always available.
-* The data is encrypted using 256-bit AES (meaning it is as secure as, say, using your bank website) and can be password protected No other malicious apps can make use of the GPS data, and it is completely private. Your data is not uploaded to any website but remains on your phone at all times, and is easily wiped away by uninstalling the app.
+* The data is encrypted using 256-bit AES (meaning it is as secure as, say, using your bank website) and can be password protected. No other malicious apps can make use of the GPS data, and it is completely private. Your data is not uploaded to any website but remains on your phone at all times, and is easily wiped away by uninstalling the app.
 * Export points to a [GPX] (https://en.wikipedia.org/wiki/GPS_Exchange_Format) file for backup purposes or to use it with other applications.
